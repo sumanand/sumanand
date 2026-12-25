@@ -6,7 +6,7 @@
 
 B.Tech Computer Science & Engineering (2024–2028) · Government Engineering College, Gopalganj (BEU)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-suman--anand--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suman-anand-dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-suman--beuwallah-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suman-beuwallah/)
 [![Email](https://img.shields.io/badge/Email-sumanshk13%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sumanshk13@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-sumanand-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sumanand)
 [![Google Play](https://img.shields.io/badge/Google_Play-BeuWallah-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=in.gecgtech.beuwallah_syllabusmockapp)
@@ -97,6 +97,6 @@ An educational web application built for a technical fest challenge to connect l
 
 ## Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/suman-anand-dev](https://www.linkedin.com/in/suman-anand-dev/)
+- **LinkedIn:** [linkedin.com/in/suman-beuwallah](https://www.linkedin.com/in/suman-beuwallah/)
 - **Email:** [sumanshk13@gmail.com](mailto:sumanshk13@gmail.com)
 - **GitHub:** [github.com/sumanand](https://github.com/sumanand)
