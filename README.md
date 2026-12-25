@@ -55,7 +55,8 @@ A full stack web platform built to streamline document printing and order fulfil
 
 ### 3. TECHयुग'26 — Annual Technical Fest (GEC Gopalganj)
 Official digital platform and event operations for Government Engineering College, Gopalganj's technical fest.
-- **My Contributions:** Event website development, digital event management workflows, and technical coordination
+- **Role:** Lead Core
+- **My Contributions:** Event website development, digital event management workflows, and core technical coordination
 - **Stack:** `HTML5` · `CSS3` · `JavaScript` · `React.js` · `Firebase`
 - **Visibility:** *Private repository*
 
@@ -73,8 +74,8 @@ An educational web application built for a technical fest challenge to connect l
 
 ## Experience & Leadership
 
-- **Technical Coordinator & Web Developer — TECHयुग'26 (GEC Gopalganj)**
-  Led website development, digital event management, and technical coordination for the college's annual technical fest.
+- **Lead Core — TECHयुग'26 (GEC Gopalganj)**
+  Served as Lead Core for the college's annual technical fest, leading website development, digital event management, and technical coordination.
 - **Android & Full Stack Product Builder — BeuWallah & KitabWallah**
   Designed, built, and shipped student-facing mobile and web applications solving academic resource access and campus print ordering.
 
