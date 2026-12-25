@@ -47,27 +47,27 @@ An Android application published on the **Google Play Store** for Bihar Engineer
 - **Stack:** `Java` · `XML` · `Firebase` · `Android Studio`
 - **Links:** [Google Play Store](https://play.google.com/store/apps/details?id=in.gecgtech.beuwallah_syllabusmockapp) · [BEU Syllabus Dataset (`BEUSmartPrep`)](https://github.com/sumanand/BEUSmartPrep)
 
-### 2. [KitabWallah](https://github.com/sumanand/kitabwallah-showcase) — Online Printout Ordering Platform
+### 2. KitabWallah — Online Printout Ordering Platform
 A full stack web platform built to streamline document printing and order fulfillment for students.
 - **My Contributions:** Frontend development, order processing logic, and full stack application development
 - **Stack:** `React.js` · `JavaScript` · `HTML5` · `CSS3` · `Firebase`
-- **Repository:** [Public Architecture & Documentation Showcase](https://github.com/sumanand/kitabwallah-showcase) *(source code private)*
+- **Visibility:** *Private repository*
 
-### 3. [TECHयुग'26](https://github.com/sumanand/techyug26-showcase) — Annual Technical Fest (GEC Gopalganj)
+### 3. TECHयुग'26 — Annual Technical Fest (GEC Gopalganj)
 Official digital platform and event operations for Government Engineering College, Gopalganj's technical fest.
 - **My Contributions:** Event website development, digital event management workflows, and technical coordination
 - **Stack:** `HTML5` · `CSS3` · `JavaScript` · `React.js` · `Firebase`
-- **Repository:** [Public Showcase & Documentation](https://github.com/sumanand/techyug26-showcase) *(source code private)*
+- **Visibility:** *Private repository*
 
-### 4. [GECG Library Management System](https://github.com/sumanand/gecg-library-showcase) — Web Library Platform
+### 4. GECG Library Management System — Web Library Platform
 A web-based library management system built to digitize book cataloging, issue/return tracking, and student records.
 - **Stack:** `PHP` · `Firebase` · `HTML5` · `CSS3` · `JavaScript`
-- **Repository:** [Public Showcase & Documentation](https://github.com/sumanand/gecg-library-showcase) *(source code private)*
+- **Visibility:** *Private repository*
 
-### 5. [Shiksha Connect](https://github.com/sumanand/shiksha-connect-showcase) — Educational Web Platform
+### 5. Shiksha Connect — Educational Web Platform
 An educational web application built for a technical fest challenge to connect learners with structured academic resources.
 - **Stack:** `HTML5` · `CSS3` · `JavaScript` · `React.js`
-- **Repository:** [Public Showcase & Documentation](https://github.com/sumanand/shiksha-connect-showcase) *(source code private)*
+- **Visibility:** *Private repository*
 
 ---
 
